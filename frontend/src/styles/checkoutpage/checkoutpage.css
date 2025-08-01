@@ -1,0 +1,31 @@
+.checkout-page {
+  padding: 2rem;
+}
+.checkout-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.checkout-item {
+  display: flex;
+  gap: 1rem;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 1rem;
+}
+.checkout-item img {
+  width: 100px;
+  height: auto;
+}
+.item-details {
+  flex-grow: 1;
+}
+.checkout-summary {
+  margin-top: 2rem;
+}
+.pay-now-button {
+  padding: 0.8rem 1.5rem;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}

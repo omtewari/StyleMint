@@ -1,0 +1,70 @@
+/* brandfilter.css */
+
+.filter-section {
+  padding: 20px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background-color: #fff;
+  max-width: 250px;
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.filter-section h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #333;
+  font-weight: bold;
+}
+
+.filter-section label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 15px;
+  color: #535766;
+  cursor: pointer;
+}
+
+.filter-section input[type="radio"] {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.filter-section input[type="radio"]:checked + span {
+  font-weight: bold;
+  color: #ff3f6c;
+}
+
+/* Optional: on hover effect */
+.filter-section label:hover {
+  color: #ff3f6c;
+}
+.filter-section {
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.filter-title {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.brand-option {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.6rem;
+  cursor: pointer;
+}
+
+.brand-option input[type='radio'] {
+  margin-right: 0.5rem;
+  cursor: pointer;
+}
+
+.brand-option label {
+  cursor: pointer;
+  font-size: 0.95rem;
+}

@@ -1,0 +1,127 @@
+.user-profile {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+.user-profile h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+.profile-details {
+  margin-bottom: 30px;
+}
+
+.profile-details label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+  color: #555;
+}
+
+.username-display,
+.edit-username {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.username-display p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.edit-username input {
+  padding: 8px 12px;
+  font-size: 16px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  width: 200px;
+}
+
+.edit-username button,
+.username-display button,
+.logout-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 6px 14px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.edit-username button:hover,
+.username-display button:hover,
+.logout-btn:hover {
+  background-color: #0056b3;
+}
+
+.logout-btn {
+  margin-top: 20px;
+  background-color: #dc3545;
+}
+
+.logout-btn:hover {
+  background-color: #a72833;
+}
+
+h3 {
+  margin-top: 40px;
+  font-size: 22px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+.order-list {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.order-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 10px;
+  background: #f9f9f9;
+}
+
+.order-items {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.order-item {
+  background: #fff;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  width: 160px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.order-item img {
+  max-width: 100%;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+
+.order-item p {
+  margin: 4px 0;
+  font-size: 14px;
+}

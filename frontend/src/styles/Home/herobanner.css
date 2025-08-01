@@ -1,0 +1,25 @@
+.hero-banner {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  overflow: hidden;
+}
+
+.banner-image {
+  width: 100%;
+  height: 450px;
+  object-fit: fill;
+  opacity: 0;
+  transition: opacity 1s  ease-in-out;
+  position: absolute;
+  top: 0;
+  left: 0;
+
+}
+
+.banner-image.active {
+  opacity: 1;
+  position: relative;
+
+
+}

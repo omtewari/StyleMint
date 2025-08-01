@@ -1,0 +1,21 @@
+/* .category-section {
+  margin: 40px;
+} */
+.category-heading {
+  padding: 10px;
+  margin-bottom: 5rem;
+  margin-top: 5rem;
+  font-size: 1.7rem;
+  color: grey;
+  margin-left: 2rem;
+}
+.category-card {
+  text-align: center;
+  padding: 10px;
+}
+.category-img {
+   width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
